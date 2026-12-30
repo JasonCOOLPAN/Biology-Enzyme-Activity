@@ -131,9 +131,3 @@ Students can use the physical components to:
 - Secure magnets inside the printed components and inspect them regularly for loosening or damage.
 - Follow the super glue manufacturer's safety instructions and allow the adhesive to cure fully.
 - This kit is an educational model and is not intended for consumption or use as a laboratory reagent.
-
-Choose an appropriate license if you want others to be able to use, modify, or redistribute your CAD files, 3D models, and instructions.
-
----
-
-**Project goal:** Make enzyme education more interactive and accessible through hands-on molecular modeling and 3D printing.
