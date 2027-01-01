@@ -9,7 +9,7 @@ FILE_DESCRIPTION(
 /* implementation_level */ '2;1');
 
 FILE_NAME(
-/* name */ 'Hexagon Galactose.step',
+/* name */ 'Galactose Molecule.step',
 /* time_stamp */ '2026-12-31T20:08:37-06:00',
 /* author */ (''),
 /* organization */ (''),
